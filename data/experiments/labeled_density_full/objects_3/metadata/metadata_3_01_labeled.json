@@ -1,0 +1,78 @@
+{
+    "image_id": 3001,
+    "image_file": "image_3_01_labeled.png",
+    "image_size": {
+        "width": 500,
+        "height": 500
+    },
+    "random_seed": 1001,
+    "replicate_index": 1,
+    "object_count_condition": 3,
+    "objects": [
+        {
+            "object_id": 1,
+            "type": "square",
+            "color": "red",
+            "position": {
+                "x": 293,
+                "y": 167
+            },
+            "size": 55,
+            "bbox": [
+                293,
+                167,
+                348,
+                222
+            ],
+            "center": {
+                "x": 320.5,
+                "y": 194.5
+            },
+            "label": "A"
+        },
+        {
+            "object_id": 2,
+            "type": "circle",
+            "color": "purple",
+            "position": {
+                "x": 198,
+                "y": 330
+            },
+            "size": 54,
+            "bbox": [
+                198,
+                330,
+                252,
+                384
+            ],
+            "center": {
+                "x": 225.0,
+                "y": 357.0
+            },
+            "label": "B"
+        },
+        {
+            "object_id": 3,
+            "type": "square",
+            "color": "yellow",
+            "position": {
+                "x": 392,
+                "y": 284
+            },
+            "size": 54,
+            "bbox": [
+                392,
+                284,
+                446,
+                338
+            ],
+            "center": {
+                "x": 419.0,
+                "y": 311.0
+            },
+            "label": "C"
+        }
+    ],
+    "text_overlay": "Alert",
+    "labeling": "visible_letter_labels"
+}

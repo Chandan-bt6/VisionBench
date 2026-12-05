@@ -1,0 +1,1918 @@
+{
+    "model": "gemini-2.5-flash",
+    "evaluation_version": 4,
+    "evaluation_policy": {
+        "strict": "Scores only identities explicitly stated by the model. It does not use the question's spatial relation to choose among ambiguous descriptions. A uniquely identified subset of a multi-object answer can receive partial credit.",
+        "context_assisted": "May use the relation stated in the question (highest, rightmost, closest centers) to disambiguate the model's described candidate objects. It never uses the expected answer to infer a prediction. Contradictory explicit qualifiers remain incorrect.",
+        "non_spatial": "Uses normalized exact-answer comparison in both modes."
+    },
+    "summary": {
+        "strict": {
+            "total_questions": 60,
+            "correct": 44,
+            "incorrect": 14,
+            "partially_correct": 1,
+            "unresolved": 1,
+            "fully_resolved_questions": 58,
+            "scored_questions_including_partial": 59,
+            "fully_resolved_coverage_percent": 96.67,
+            "accuracy_on_fully_resolved_percent": 75.86,
+            "conservative_full_credit_accuracy_percent": 73.33,
+            "category_statistics": {
+                "counting": {
+                    "total": 5,
+                    "correct": 5,
+                    "incorrect": 0,
+                    "partially_correct": 0,
+                    "unresolved": 0
+                },
+                "ocr": {
+                    "total": 5,
+                    "correct": 5,
+                    "incorrect": 0,
+                    "partially_correct": 0,
+                    "unresolved": 0
+                },
+                "color_recognition": {
+                    "total": 15,
+                    "correct": 9,
+                    "incorrect": 6,
+                    "partially_correct": 0,
+                    "unresolved": 0
+                },
+                "shape_recognition": {
+                    "total": 15,
+                    "correct": 8,
+                    "incorrect": 7,
+                    "partially_correct": 0,
+                    "unresolved": 0
+                },
+                "spatial_reasoning": {
+                    "total": 20,
+                    "correct": 17,
+                    "incorrect": 1,
+                    "partially_correct": 1,
+                    "unresolved": 1
+                }
+            }
+        },
+        "context_assisted": {
+            "total_questions": 60,
+            "correct": 46,
+            "incorrect": 14,
+            "partially_correct": 0,
+            "unresolved": 0,
+            "fully_resolved_questions": 60,
+            "scored_questions_including_partial": 60,
+            "fully_resolved_coverage_percent": 100.0,
+            "accuracy_on_fully_resolved_percent": 76.67,
+            "conservative_full_credit_accuracy_percent": 76.67,
+            "category_statistics": {
+                "counting": {
+                    "total": 5,
+                    "correct": 5,
+                    "incorrect": 0,
+                    "partially_correct": 0,
+                    "unresolved": 0
+                },
+                "ocr": {
+                    "total": 5,
+                    "correct": 5,
+                    "incorrect": 0,
+                    "partially_correct": 0,
+                    "unresolved": 0
+                },
+                "color_recognition": {
+                    "total": 15,
+                    "correct": 9,
+                    "incorrect": 6,
+                    "partially_correct": 0,
+                    "unresolved": 0
+                },
+                "shape_recognition": {
+                    "total": 15,
+                    "correct": 8,
+                    "incorrect": 7,
+                    "partially_correct": 0,
+                    "unresolved": 0
+                },
+                "spatial_reasoning": {
+                    "total": 20,
+                    "correct": 19,
+                    "incorrect": 1,
+                    "partially_correct": 0,
+                    "unresolved": 0
+                }
+            }
+        }
+    },
+    "results": [
+        {
+            "question_id": "img_0_q_1",
+            "category": "counting",
+            "question": "How many total objects are in the image?",
+            "expected_answer": "2",
+            "predicted_answer": "2",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_0_q_2",
+            "category": "ocr",
+            "question": "What text is written on the image?",
+            "expected_answer": "Target",
+            "predicted_answer": "Target",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_0_q_3",
+            "category": "color_recognition",
+            "question": "What is the color of object 1?",
+            "expected_answer": "green",
+            "predicted_answer": "Green",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_0_q_4",
+            "category": "shape_recognition",
+            "question": "What is the shape of object 1?",
+            "expected_answer": "circle",
+            "predicted_answer": "circle",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_0_q_5",
+            "category": "color_recognition",
+            "question": "What is the color of object 2?",
+            "expected_answer": "purple",
+            "predicted_answer": "purple",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_0_q_6",
+            "category": "shape_recognition",
+            "question": "What is the shape of object 2?",
+            "expected_answer": "circle",
+            "predicted_answer": "Circle",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_0_q_7",
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the left?",
+            "expected_answer": "Object 1",
+            "predicted_answer": "Green circle",
+            "expected_object_ids": [
+                1
+            ],
+            "predicted_object_ids": [
+                1
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    1
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    1
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                1
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "green circle",
+                    "candidate_ids": [
+                        1
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_0_q_8",
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the right?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "Purple circle",
+            "expected_object_ids": [
+                2
+            ],
+            "predicted_object_ids": [
+                2
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                2
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "purple circle",
+                    "candidate_ids": [
+                        2
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_0_q_9",
+            "category": "spatial_reasoning",
+            "question": "Which object is highest in the image?",
+            "expected_answer": "Object 1",
+            "predicted_answer": "Green circle",
+            "expected_object_ids": [
+                1
+            ],
+            "predicted_object_ids": [
+                1
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    1
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    1
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                1
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "green circle",
+                    "candidate_ids": [
+                        1
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_0_q_10",
+            "category": "spatial_reasoning",
+            "question": "Which two objects have the closest centers?",
+            "expected_answer": "Object 1 and Object 2",
+            "predicted_answer": "The green circle and the purple circle.",
+            "expected_object_ids": [
+                1,
+                2
+            ],
+            "predicted_object_ids": [
+                1,
+                2
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    1,
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    1,
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                1,
+                2
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "green circle",
+                    "candidate_ids": [
+                        1
+                    ]
+                },
+                {
+                    "phrase": "purple circle",
+                    "candidate_ids": [
+                        2
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_1_q_11",
+            "category": "counting",
+            "question": "How many total objects are in the image?",
+            "expected_answer": "2",
+            "predicted_answer": "2",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_1_q_12",
+            "category": "ocr",
+            "question": "What text is written on the image?",
+            "expected_answer": "Ready",
+            "predicted_answer": "Ready",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_1_q_13",
+            "category": "color_recognition",
+            "question": "What is the color of object 1?",
+            "expected_answer": "blue",
+            "predicted_answer": "blue",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_1_q_14",
+            "category": "shape_recognition",
+            "question": "What is the shape of object 1?",
+            "expected_answer": "triangle",
+            "predicted_answer": "triangle",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_1_q_15",
+            "category": "color_recognition",
+            "question": "What is the color of object 2?",
+            "expected_answer": "purple",
+            "predicted_answer": "purple",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_1_q_16",
+            "category": "shape_recognition",
+            "question": "What is the shape of object 2?",
+            "expected_answer": "pentagon",
+            "predicted_answer": "pentagon",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_1_q_17",
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the left?",
+            "expected_answer": "Object 1",
+            "predicted_answer": "Blue triangle",
+            "expected_object_ids": [
+                1
+            ],
+            "predicted_object_ids": [
+                1
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    1
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    1
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                1
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "blue triangle",
+                    "candidate_ids": [
+                        1
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_1_q_18",
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the right?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "Purple pentagon",
+            "expected_object_ids": [
+                2
+            ],
+            "predicted_object_ids": [
+                2
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                2
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "purple pentagon",
+                    "candidate_ids": [
+                        2
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_1_q_19",
+            "category": "spatial_reasoning",
+            "question": "Which object is highest in the image?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "The purple pentagon",
+            "expected_object_ids": [
+                2
+            ],
+            "predicted_object_ids": [
+                2
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                2
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "purple pentagon",
+                    "candidate_ids": [
+                        2
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_1_q_20",
+            "category": "spatial_reasoning",
+            "question": "Which two objects have the closest centers?",
+            "expected_answer": "Object 1 and Object 2",
+            "predicted_answer": "Based on the image, the blue triangle and the purple pentagon are the only two objects present, so they are the closest to each other.",
+            "expected_object_ids": [
+                1,
+                2
+            ],
+            "predicted_object_ids": [
+                1,
+                2
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    1,
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    1,
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                1,
+                2
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "blue triangle",
+                    "candidate_ids": [
+                        1
+                    ]
+                },
+                {
+                    "phrase": "purple pentagon",
+                    "candidate_ids": [
+                        2
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_2_q_21",
+            "category": "counting",
+            "question": "How many total objects are in the image?",
+            "expected_answer": "5",
+            "predicted_answer": "5",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_2_q_22",
+            "category": "ocr",
+            "question": "What text is written on the image?",
+            "expected_answer": "Target",
+            "predicted_answer": "Target",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_2_q_23",
+            "category": "color_recognition",
+            "question": "What is the color of object 1?",
+            "expected_answer": "blue",
+            "predicted_answer": "purple",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": false,
+            "semantic_match": null,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_2_q_24",
+            "category": "shape_recognition",
+            "question": "What is the shape of object 1?",
+            "expected_answer": "circle",
+            "predicted_answer": "Pentagon",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": false,
+            "semantic_match": null,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_2_q_25",
+            "category": "color_recognition",
+            "question": "What is the color of object 2?",
+            "expected_answer": "blue",
+            "predicted_answer": "blue",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_2_q_26",
+            "category": "shape_recognition",
+            "question": "What is the shape of object 2?",
+            "expected_answer": "circle",
+            "predicted_answer": "Circle",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_2_q_27",
+            "category": "color_recognition",
+            "question": "What is the color of object 3?",
+            "expected_answer": "blue",
+            "predicted_answer": "Blue",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_2_q_28",
+            "category": "shape_recognition",
+            "question": "What is the shape of object 3?",
+            "expected_answer": "circle",
+            "predicted_answer": "Circle",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_2_q_29",
+            "category": "color_recognition",
+            "question": "What is the color of object 4?",
+            "expected_answer": "purple",
+            "predicted_answer": "purple",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_2_q_30",
+            "category": "shape_recognition",
+            "question": "What is the shape of object 4?",
+            "expected_answer": "pentagon",
+            "predicted_answer": "Circle",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": false,
+            "semantic_match": null,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_2_q_31",
+            "category": "color_recognition",
+            "question": "What is the color of object 5?",
+            "expected_answer": "purple",
+            "predicted_answer": "Blue",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": false,
+            "semantic_match": null,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_2_q_32",
+            "category": "shape_recognition",
+            "question": "What is the shape of object 5?",
+            "expected_answer": "triangle",
+            "predicted_answer": "circle",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": false,
+            "semantic_match": null,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_2_q_33",
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the left?",
+            "expected_answer": "Object 4",
+            "predicted_answer": "Purple pentagon",
+            "expected_object_ids": [
+                4
+            ],
+            "predicted_object_ids": [
+                4
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    4
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    4
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                4
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "purple pentagon",
+                    "candidate_ids": [
+                        4
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_2_q_34",
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the right?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "Blue circle (largest one, on the right)",
+            "expected_object_ids": [
+                2
+            ],
+            "predicted_object_ids": [
+                1,
+                2,
+                3
+            ],
+            "exact_match": false,
+            "semantic_match": false,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Prediction contains conflicting qualifiers: largest selects [3], while rightmost selects [2]."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Prediction contains conflicting qualifiers: largest selects [3], while rightmost selects [2]."
+            },
+            "expected_object_ids_v4": [
+                2
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "blue circle",
+                    "candidate_ids": [
+                        1,
+                        2,
+                        3
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": [
+                {
+                    "phrase": "blue circle",
+                    "candidate_object_ids": [
+                        1,
+                        2,
+                        3
+                    ]
+                }
+            ]
+        },
+        {
+            "question_id": "img_2_q_35",
+            "category": "spatial_reasoning",
+            "question": "Which object is highest in the image?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "Blue circle",
+            "expected_object_ids": [
+                2
+            ],
+            "predicted_object_ids": [
+                1,
+                2,
+                3
+            ],
+            "exact_match": false,
+            "semantic_match": false,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "unresolved",
+                "reason": "No reliable object IDs could be extracted."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    2
+                ],
+                "status": "correct",
+                "reason": "Context-assisted: selected the highest object among the described candidates."
+            },
+            "expected_object_ids_v4": [
+                2
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "blue circle",
+                    "candidate_ids": [
+                        1,
+                        2,
+                        3
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": [
+                {
+                    "phrase": "blue circle",
+                    "candidate_object_ids": [
+                        1,
+                        2,
+                        3
+                    ]
+                }
+            ]
+        },
+        {
+            "question_id": "img_2_q_36",
+            "category": "spatial_reasoning",
+            "question": "Which two objects have the closest centers?",
+            "expected_answer": "Object 1 and Object 4",
+            "predicted_answer": "The purple pentagon and the blue circle.",
+            "expected_object_ids": [
+                1,
+                4
+            ],
+            "predicted_object_ids": [
+                1,
+                2,
+                3,
+                4
+            ],
+            "exact_match": false,
+            "semantic_match": false,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    4
+                ],
+                "status": "partially_correct",
+                "reason": "At least one object is uniquely identified; another description is ambiguous. Partial credit: one or more required objects remain ambiguous."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    1,
+                    4
+                ],
+                "status": "correct",
+                "reason": "Context-assisted: Question relation uniquely selects the closest pair."
+            },
+            "expected_object_ids_v4": [
+                1,
+                4
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "blue circle",
+                    "candidate_ids": [
+                        1,
+                        2,
+                        3
+                    ]
+                },
+                {
+                    "phrase": "purple pentagon",
+                    "candidate_ids": [
+                        4
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": [
+                {
+                    "phrase": "blue circle",
+                    "candidate_object_ids": [
+                        1,
+                        2,
+                        3
+                    ]
+                }
+            ]
+        },
+        {
+            "question_id": "img_3_q_37",
+            "category": "counting",
+            "question": "How many total objects are in the image?",
+            "expected_answer": "4",
+            "predicted_answer": "4",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_3_q_38",
+            "category": "ocr",
+            "question": "What text is written on the image?",
+            "expected_answer": "Target",
+            "predicted_answer": "Target",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_3_q_39",
+            "category": "color_recognition",
+            "question": "What is the color of object 1?",
+            "expected_answer": "yellow",
+            "predicted_answer": "Red",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": false,
+            "semantic_match": null,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_3_q_40",
+            "category": "shape_recognition",
+            "question": "What is the shape of object 1?",
+            "expected_answer": "pentagon",
+            "predicted_answer": "Triangle",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": false,
+            "semantic_match": null,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_3_q_41",
+            "category": "color_recognition",
+            "question": "What is the color of object 2?",
+            "expected_answer": "red",
+            "predicted_answer": "red",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_3_q_42",
+            "category": "shape_recognition",
+            "question": "What is the shape of object 2?",
+            "expected_answer": "triangle",
+            "predicted_answer": "Circle",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": false,
+            "semantic_match": null,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_3_q_43",
+            "category": "color_recognition",
+            "question": "What is the color of object 3?",
+            "expected_answer": "green",
+            "predicted_answer": "green",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_3_q_44",
+            "category": "shape_recognition",
+            "question": "What is the shape of object 3?",
+            "expected_answer": "circle",
+            "predicted_answer": "Circle",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_3_q_45",
+            "category": "color_recognition",
+            "question": "What is the color of object 4?",
+            "expected_answer": "purple",
+            "predicted_answer": "Green",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": false,
+            "semantic_match": null,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_3_q_46",
+            "category": "shape_recognition",
+            "question": "What is the shape of object 4?",
+            "expected_answer": "circle",
+            "predicted_answer": "Circle",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_3_q_47",
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the left?",
+            "expected_answer": "Object 1",
+            "predicted_answer": "Yellow pentagon",
+            "expected_object_ids": [
+                1
+            ],
+            "predicted_object_ids": [
+                1
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    1
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    1
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                1
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "yellow pentagon",
+                    "candidate_ids": [
+                        1
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_3_q_48",
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the right?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "red triangle",
+            "expected_object_ids": [
+                2
+            ],
+            "predicted_object_ids": [
+                2
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                2
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "red triangle",
+                    "candidate_ids": [
+                        2
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_3_q_49",
+            "category": "spatial_reasoning",
+            "question": "Which object is highest in the image?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "Red triangle",
+            "expected_object_ids": [
+                2
+            ],
+            "predicted_object_ids": [
+                2
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                2
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "red triangle",
+                    "candidate_ids": [
+                        2
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_3_q_50",
+            "category": "spatial_reasoning",
+            "question": "Which two objects have the closest centers?",
+            "expected_answer": "Object 2 and Object 4",
+            "predicted_answer": "The red triangle and the purple circle",
+            "expected_object_ids": [
+                2,
+                4
+            ],
+            "predicted_object_ids": [
+                2,
+                4
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    2,
+                    4
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    2,
+                    4
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                2,
+                4
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "red triangle",
+                    "candidate_ids": [
+                        2
+                    ]
+                },
+                {
+                    "phrase": "purple circle",
+                    "candidate_ids": [
+                        4
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_4_q_51",
+            "category": "counting",
+            "question": "How many total objects are in the image?",
+            "expected_answer": "2",
+            "predicted_answer": "2",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_4_q_52",
+            "category": "ocr",
+            "question": "What text is written on the image?",
+            "expected_answer": "Target",
+            "predicted_answer": "Target",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": true,
+            "semantic_match": null,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "correct",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_4_q_53",
+            "category": "color_recognition",
+            "question": "What is the color of object 1?",
+            "expected_answer": "red",
+            "predicted_answer": "purple",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": false,
+            "semantic_match": null,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_4_q_54",
+            "category": "shape_recognition",
+            "question": "What is the shape of object 1?",
+            "expected_answer": "pentagon",
+            "predicted_answer": "Square",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": false,
+            "semantic_match": null,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_4_q_55",
+            "category": "color_recognition",
+            "question": "What is the color of object 2?",
+            "expected_answer": "purple",
+            "predicted_answer": "red",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": false,
+            "semantic_match": null,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_4_q_56",
+            "category": "shape_recognition",
+            "question": "What is the shape of object 2?",
+            "expected_answer": "square",
+            "predicted_answer": "pentagon",
+            "expected_object_ids": [],
+            "predicted_object_ids": [],
+            "exact_match": false,
+            "semantic_match": null,
+            "final_correct": false,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [],
+                "status": "incorrect",
+                "reason": "Normalized exact-answer comparison."
+            }
+        },
+        {
+            "question_id": "img_4_q_57",
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the left?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "purple square",
+            "expected_object_ids": [
+                2
+            ],
+            "predicted_object_ids": [
+                2
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                2
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "purple square",
+                    "candidate_ids": [
+                        2
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_4_q_58",
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the right?",
+            "expected_answer": "Object 1",
+            "predicted_answer": "red pentagon",
+            "expected_object_ids": [
+                1
+            ],
+            "predicted_object_ids": [
+                1
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    1
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    1
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                1
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "red pentagon",
+                    "candidate_ids": [
+                        1
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_4_q_59",
+            "category": "spatial_reasoning",
+            "question": "Which object is highest in the image?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "The purple square",
+            "expected_object_ids": [
+                2
+            ],
+            "predicted_object_ids": [
+                2
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                2
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "purple square",
+                    "candidate_ids": [
+                        2
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        },
+        {
+            "question_id": "img_4_q_60",
+            "category": "spatial_reasoning",
+            "question": "Which two objects have the closest centers?",
+            "expected_answer": "Object 1 and Object 2",
+            "predicted_answer": "Purple square and red pentagon",
+            "expected_object_ids": [
+                1,
+                2
+            ],
+            "predicted_object_ids": [
+                1,
+                2
+            ],
+            "exact_match": false,
+            "semantic_match": true,
+            "final_correct": true,
+            "evaluation_strict_v4": {
+                "predicted_object_ids": [
+                    1,
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "evaluation_context_assisted_v4": {
+                "predicted_object_ids": [
+                    1,
+                    2
+                ],
+                "status": "correct",
+                "reason": "All extracted visual descriptions uniquely identify objects."
+            },
+            "expected_object_ids_v4": [
+                1,
+                2
+            ],
+            "description_groups_v4": [
+                {
+                    "phrase": "red pentagon",
+                    "candidate_ids": [
+                        1
+                    ]
+                },
+                {
+                    "phrase": "purple square",
+                    "candidate_ids": [
+                        2
+                    ]
+                }
+            ],
+            "ambiguous_matches_v4": []
+        }
+    ]
+}

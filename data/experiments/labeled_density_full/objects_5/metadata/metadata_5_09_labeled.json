@@ -1,0 +1,120 @@
+{
+    "image_id": 5009,
+    "image_file": "image_5_09_labeled.png",
+    "image_size": {
+        "width": 500,
+        "height": 500
+    },
+    "random_seed": 1009,
+    "replicate_index": 9,
+    "object_count_condition": 5,
+    "objects": [
+        {
+            "object_id": 1,
+            "type": "circle",
+            "color": "yellow",
+            "position": {
+                "x": 340,
+                "y": 109
+            },
+            "size": 40,
+            "bbox": [
+                340,
+                109,
+                380,
+                149
+            ],
+            "center": {
+                "x": 360.0,
+                "y": 129.0
+            },
+            "label": "A"
+        },
+        {
+            "object_id": 2,
+            "type": "pentagon",
+            "color": "green",
+            "position": {
+                "x": 219,
+                "y": 371
+            },
+            "size": 74,
+            "bbox": [
+                219,
+                371,
+                293,
+                445
+            ],
+            "center": {
+                "x": 256.0,
+                "y": 408.0
+            },
+            "label": "B"
+        },
+        {
+            "object_id": 3,
+            "type": "triangle",
+            "color": "red",
+            "position": {
+                "x": 94,
+                "y": 147
+            },
+            "size": 44,
+            "bbox": [
+                94,
+                147,
+                138,
+                191
+            ],
+            "center": {
+                "x": 116.0,
+                "y": 169.0
+            },
+            "label": "C"
+        },
+        {
+            "object_id": 4,
+            "type": "triangle",
+            "color": "purple",
+            "position": {
+                "x": 114,
+                "y": 354
+            },
+            "size": 73,
+            "bbox": [
+                114,
+                354,
+                187,
+                427
+            ],
+            "center": {
+                "x": 150.5,
+                "y": 390.5
+            },
+            "label": "D"
+        },
+        {
+            "object_id": 5,
+            "type": "triangle",
+            "color": "red",
+            "position": {
+                "x": 309,
+                "y": 170
+            },
+            "size": 69,
+            "bbox": [
+                309,
+                170,
+                378,
+                239
+            ],
+            "center": {
+                "x": 343.5,
+                "y": 204.5
+            },
+            "label": "E"
+        }
+    ],
+    "text_overlay": "Alert",
+    "labeling": "visible_letter_labels"
+}

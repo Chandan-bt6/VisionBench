@@ -1,0 +1,183 @@
+{
+    "image_id": 8003,
+    "image_file": "image_8_03_labeled.png",
+    "image_size": {
+        "width": 500,
+        "height": 500
+    },
+    "random_seed": 1003,
+    "replicate_index": 3,
+    "object_count_condition": 8,
+    "objects": [
+        {
+            "object_id": 1,
+            "type": "pentagon",
+            "color": "red",
+            "position": {
+                "x": 55,
+                "y": 182
+            },
+            "size": 44,
+            "bbox": [
+                55,
+                182,
+                99,
+                226
+            ],
+            "center": {
+                "x": 77.0,
+                "y": 204.0
+            },
+            "label": "A"
+        },
+        {
+            "object_id": 2,
+            "type": "circle",
+            "color": "purple",
+            "position": {
+                "x": 177,
+                "y": 374
+            },
+            "size": 47,
+            "bbox": [
+                177,
+                374,
+                224,
+                421
+            ],
+            "center": {
+                "x": 200.5,
+                "y": 397.5
+            },
+            "label": "B"
+        },
+        {
+            "object_id": 3,
+            "type": "square",
+            "color": "green",
+            "position": {
+                "x": 339,
+                "y": 290
+            },
+            "size": 49,
+            "bbox": [
+                339,
+                290,
+                388,
+                339
+            ],
+            "center": {
+                "x": 363.5,
+                "y": 314.5
+            },
+            "label": "C"
+        },
+        {
+            "object_id": 4,
+            "type": "pentagon",
+            "color": "blue",
+            "position": {
+                "x": 150,
+                "y": 81
+            },
+            "size": 48,
+            "bbox": [
+                150,
+                81,
+                198,
+                129
+            ],
+            "center": {
+                "x": 174.0,
+                "y": 105.0
+            },
+            "label": "D"
+        },
+        {
+            "object_id": 5,
+            "type": "triangle",
+            "color": "purple",
+            "position": {
+                "x": 258,
+                "y": 318
+            },
+            "size": 73,
+            "bbox": [
+                258,
+                318,
+                331,
+                391
+            ],
+            "center": {
+                "x": 294.5,
+                "y": 354.5
+            },
+            "label": "E"
+        },
+        {
+            "object_id": 6,
+            "type": "triangle",
+            "color": "blue",
+            "position": {
+                "x": 234,
+                "y": 97
+            },
+            "size": 65,
+            "bbox": [
+                234,
+                97,
+                299,
+                162
+            ],
+            "center": {
+                "x": 266.5,
+                "y": 129.5
+            },
+            "label": "F"
+        },
+        {
+            "object_id": 7,
+            "type": "pentagon",
+            "color": "red",
+            "position": {
+                "x": 275,
+                "y": 170
+            },
+            "size": 57,
+            "bbox": [
+                275,
+                170,
+                332,
+                227
+            ],
+            "center": {
+                "x": 303.5,
+                "y": 198.5
+            },
+            "label": "G"
+        },
+        {
+            "object_id": 8,
+            "type": "pentagon",
+            "color": "blue",
+            "position": {
+                "x": 343,
+                "y": 150
+            },
+            "size": 52,
+            "bbox": [
+                343,
+                150,
+                395,
+                202
+            ],
+            "center": {
+                "x": 369.0,
+                "y": 176.0
+            },
+            "label": "H"
+        }
+    ],
+    "text_overlay": "Ready",
+    "labeling": "visible_letter_labels"
+}

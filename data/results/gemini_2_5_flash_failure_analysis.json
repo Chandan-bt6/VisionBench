@@ -1,0 +1,878 @@
+{
+    "model": "gemini-2.5-flash",
+    "analysis_version": 1,
+    "error_count_analyzed": 13,
+    "image_error_summary": {
+        "2": {
+            "color_errors": 2,
+            "shape_errors": 3,
+            "total": 5
+        },
+        "3": {
+            "color_errors": 2,
+            "shape_errors": 2,
+            "total": 4
+        },
+        "4": {
+            "color_errors": 2,
+            "shape_errors": 2,
+            "total": 4
+        }
+    },
+    "same_object_color_and_shape_failures": [
+        {
+            "image_id": 2,
+            "object_id": 1,
+            "color_prediction": "purple",
+            "color_expected": "blue",
+            "shape_prediction": "pentagon",
+            "shape_expected": "circle",
+            "note": "Both attributes were wrong for the same object. This supports investigating object localization/identity binding, but does not prove it."
+        },
+        {
+            "image_id": 2,
+            "object_id": 5,
+            "color_prediction": "blue",
+            "color_expected": "purple",
+            "shape_prediction": "circle",
+            "shape_expected": "triangle",
+            "note": "Both attributes were wrong for the same object. This supports investigating object localization/identity binding, but does not prove it."
+        },
+        {
+            "image_id": 3,
+            "object_id": 1,
+            "color_prediction": "red",
+            "color_expected": "yellow",
+            "shape_prediction": "triangle",
+            "shape_expected": "pentagon",
+            "note": "Both attributes were wrong for the same object. This supports investigating object localization/identity binding, but does not prove it."
+        },
+        {
+            "image_id": 4,
+            "object_id": 1,
+            "color_prediction": "purple",
+            "color_expected": "red",
+            "shape_prediction": "square",
+            "shape_expected": "pentagon",
+            "note": "Both attributes were wrong for the same object. This supports investigating object localization/identity binding, but does not prove it."
+        },
+        {
+            "image_id": 4,
+            "object_id": 2,
+            "color_prediction": "red",
+            "color_expected": "purple",
+            "shape_prediction": "pentagon",
+            "shape_expected": "square",
+            "note": "Both attributes were wrong for the same object. This supports investigating object localization/identity binding, but does not prove it."
+        }
+    ],
+    "error_diagnostics": [
+        {
+            "question_id": "img_2_q_23",
+            "image_id": 2,
+            "category": "color_recognition",
+            "target_object_id": 1,
+            "target_ground_truth": "blue",
+            "model_prediction": "purple",
+            "target_object_metadata": {
+                "color": "blue",
+                "shape": "circle",
+                "center": {
+                    "x": 192.0,
+                    "y": 225.0
+                },
+                "bbox": [
+                    165.0,
+                    198.0,
+                    219.0,
+                    252.0
+                ]
+            },
+            "predicted_attribute_matches_other_objects": [
+                {
+                    "object_id": 4,
+                    "attribute": "purple",
+                    "center_distance_px": 82.57,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 5,
+                    "attribute": "purple",
+                    "center_distance_px": 124.34,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "other_objects_ranked_by_center_distance": [
+                {
+                    "object_id": 4,
+                    "color": "purple",
+                    "shape": "pentagon",
+                    "center_distance_px": 82.57,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 5,
+                    "color": "purple",
+                    "shape": "triangle",
+                    "center_distance_px": 124.34,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 3,
+                    "color": "blue",
+                    "shape": "circle",
+                    "center_distance_px": 161.68,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 2,
+                    "color": "blue",
+                    "shape": "circle",
+                    "center_distance_px": 226.52,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "evidence_flags": {
+                "prediction_matches_another_object_attribute": true,
+                "target_bbox_overlaps_another_object": false,
+                "target_has_nearby_object_with_same_predicted_attribute": true
+            },
+            "interpretation_limit": "These are observable correlations, not proof of the model's internal cause."
+        },
+        {
+            "question_id": "img_2_q_24",
+            "image_id": 2,
+            "category": "shape_recognition",
+            "target_object_id": 1,
+            "target_ground_truth": "circle",
+            "model_prediction": "pentagon",
+            "target_object_metadata": {
+                "color": "blue",
+                "shape": "circle",
+                "center": {
+                    "x": 192.0,
+                    "y": 225.0
+                },
+                "bbox": [
+                    165.0,
+                    198.0,
+                    219.0,
+                    252.0
+                ]
+            },
+            "predicted_attribute_matches_other_objects": [
+                {
+                    "object_id": 4,
+                    "attribute": "pentagon",
+                    "center_distance_px": 82.57,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "other_objects_ranked_by_center_distance": [
+                {
+                    "object_id": 4,
+                    "color": "purple",
+                    "shape": "pentagon",
+                    "center_distance_px": 82.57,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 5,
+                    "color": "purple",
+                    "shape": "triangle",
+                    "center_distance_px": 124.34,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 3,
+                    "color": "blue",
+                    "shape": "circle",
+                    "center_distance_px": 161.68,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 2,
+                    "color": "blue",
+                    "shape": "circle",
+                    "center_distance_px": 226.52,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "evidence_flags": {
+                "prediction_matches_another_object_attribute": true,
+                "target_bbox_overlaps_another_object": false,
+                "target_has_nearby_object_with_same_predicted_attribute": true
+            },
+            "interpretation_limit": "These are observable correlations, not proof of the model's internal cause."
+        },
+        {
+            "question_id": "img_2_q_30",
+            "image_id": 2,
+            "category": "shape_recognition",
+            "target_object_id": 4,
+            "target_ground_truth": "pentagon",
+            "model_prediction": "circle",
+            "target_object_metadata": {
+                "color": "purple",
+                "shape": "pentagon",
+                "center": {
+                    "x": 113.0,
+                    "y": 249.0
+                },
+                "bbox": [
+                    87.0,
+                    223.0,
+                    139.0,
+                    275.0
+                ]
+            },
+            "predicted_attribute_matches_other_objects": [
+                {
+                    "object_id": 1,
+                    "attribute": "circle",
+                    "center_distance_px": 82.57,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 2,
+                    "attribute": "circle",
+                    "center_distance_px": 303.17,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 3,
+                    "attribute": "circle",
+                    "center_distance_px": 239.54,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "other_objects_ranked_by_center_distance": [
+                {
+                    "object_id": 1,
+                    "color": "blue",
+                    "shape": "circle",
+                    "center_distance_px": 82.57,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 5,
+                    "color": "purple",
+                    "shape": "triangle",
+                    "center_distance_px": 83.19,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 3,
+                    "color": "blue",
+                    "shape": "circle",
+                    "center_distance_px": 239.54,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 2,
+                    "color": "blue",
+                    "shape": "circle",
+                    "center_distance_px": 303.17,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "evidence_flags": {
+                "prediction_matches_another_object_attribute": true,
+                "target_bbox_overlaps_another_object": false,
+                "target_has_nearby_object_with_same_predicted_attribute": true
+            },
+            "interpretation_limit": "These are observable correlations, not proof of the model's internal cause."
+        },
+        {
+            "question_id": "img_2_q_31",
+            "image_id": 2,
+            "category": "color_recognition",
+            "target_object_id": 5,
+            "target_ground_truth": "purple",
+            "model_prediction": "blue",
+            "target_object_metadata": {
+                "color": "purple",
+                "shape": "triangle",
+                "center": {
+                    "x": 127.0,
+                    "y": 331.0
+                },
+                "bbox": [
+                    107.0,
+                    311.0,
+                    147.0,
+                    351.0
+                ]
+            },
+            "predicted_attribute_matches_other_objects": [
+                {
+                    "object_id": 1,
+                    "attribute": "blue",
+                    "center_distance_px": 124.34,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 2,
+                    "attribute": "blue",
+                    "center_distance_px": 347.68,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 3,
+                    "attribute": "blue",
+                    "center_distance_px": 241.52,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "other_objects_ranked_by_center_distance": [
+                {
+                    "object_id": 4,
+                    "color": "purple",
+                    "shape": "pentagon",
+                    "center_distance_px": 83.19,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 1,
+                    "color": "blue",
+                    "shape": "circle",
+                    "center_distance_px": 124.34,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 3,
+                    "color": "blue",
+                    "shape": "circle",
+                    "center_distance_px": 241.52,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 2,
+                    "color": "blue",
+                    "shape": "circle",
+                    "center_distance_px": 347.68,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "evidence_flags": {
+                "prediction_matches_another_object_attribute": true,
+                "target_bbox_overlaps_another_object": false,
+                "target_has_nearby_object_with_same_predicted_attribute": false
+            },
+            "interpretation_limit": "These are observable correlations, not proof of the model's internal cause."
+        },
+        {
+            "question_id": "img_2_q_32",
+            "image_id": 2,
+            "category": "shape_recognition",
+            "target_object_id": 5,
+            "target_ground_truth": "triangle",
+            "model_prediction": "circle",
+            "target_object_metadata": {
+                "color": "purple",
+                "shape": "triangle",
+                "center": {
+                    "x": 127.0,
+                    "y": 331.0
+                },
+                "bbox": [
+                    107.0,
+                    311.0,
+                    147.0,
+                    351.0
+                ]
+            },
+            "predicted_attribute_matches_other_objects": [
+                {
+                    "object_id": 1,
+                    "attribute": "circle",
+                    "center_distance_px": 124.34,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 2,
+                    "attribute": "circle",
+                    "center_distance_px": 347.68,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 3,
+                    "attribute": "circle",
+                    "center_distance_px": 241.52,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "other_objects_ranked_by_center_distance": [
+                {
+                    "object_id": 4,
+                    "color": "purple",
+                    "shape": "pentagon",
+                    "center_distance_px": 83.19,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 1,
+                    "color": "blue",
+                    "shape": "circle",
+                    "center_distance_px": 124.34,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 3,
+                    "color": "blue",
+                    "shape": "circle",
+                    "center_distance_px": 241.52,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 2,
+                    "color": "blue",
+                    "shape": "circle",
+                    "center_distance_px": 347.68,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "evidence_flags": {
+                "prediction_matches_another_object_attribute": true,
+                "target_bbox_overlaps_another_object": false,
+                "target_has_nearby_object_with_same_predicted_attribute": false
+            },
+            "interpretation_limit": "These are observable correlations, not proof of the model's internal cause."
+        },
+        {
+            "question_id": "img_3_q_39",
+            "image_id": 3,
+            "category": "color_recognition",
+            "target_object_id": 1,
+            "target_ground_truth": "yellow",
+            "model_prediction": "red",
+            "target_object_metadata": {
+                "color": "yellow",
+                "shape": "pentagon",
+                "center": {
+                    "x": 114.0,
+                    "y": 228.0
+                },
+                "bbox": [
+                    91.0,
+                    205.0,
+                    137.0,
+                    251.0
+                ]
+            },
+            "predicted_attribute_matches_other_objects": [
+                {
+                    "object_id": 2,
+                    "attribute": "red",
+                    "center_distance_px": 253.65,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "other_objects_ranked_by_center_distance": [
+                {
+                    "object_id": 4,
+                    "color": "purple",
+                    "shape": "circle",
+                    "center_distance_px": 191.92,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 3,
+                    "color": "green",
+                    "shape": "circle",
+                    "center_distance_px": 206.49,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 2,
+                    "color": "red",
+                    "shape": "triangle",
+                    "center_distance_px": 253.65,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "evidence_flags": {
+                "prediction_matches_another_object_attribute": true,
+                "target_bbox_overlaps_another_object": false,
+                "target_has_nearby_object_with_same_predicted_attribute": false
+            },
+            "interpretation_limit": "These are observable correlations, not proof of the model's internal cause."
+        },
+        {
+            "question_id": "img_3_q_40",
+            "image_id": 3,
+            "category": "shape_recognition",
+            "target_object_id": 1,
+            "target_ground_truth": "pentagon",
+            "model_prediction": "triangle",
+            "target_object_metadata": {
+                "color": "yellow",
+                "shape": "pentagon",
+                "center": {
+                    "x": 114.0,
+                    "y": 228.0
+                },
+                "bbox": [
+                    91.0,
+                    205.0,
+                    137.0,
+                    251.0
+                ]
+            },
+            "predicted_attribute_matches_other_objects": [
+                {
+                    "object_id": 2,
+                    "attribute": "triangle",
+                    "center_distance_px": 253.65,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "other_objects_ranked_by_center_distance": [
+                {
+                    "object_id": 4,
+                    "color": "purple",
+                    "shape": "circle",
+                    "center_distance_px": 191.92,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 3,
+                    "color": "green",
+                    "shape": "circle",
+                    "center_distance_px": 206.49,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 2,
+                    "color": "red",
+                    "shape": "triangle",
+                    "center_distance_px": 253.65,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "evidence_flags": {
+                "prediction_matches_another_object_attribute": true,
+                "target_bbox_overlaps_another_object": false,
+                "target_has_nearby_object_with_same_predicted_attribute": false
+            },
+            "interpretation_limit": "These are observable correlations, not proof of the model's internal cause."
+        },
+        {
+            "question_id": "img_3_q_42",
+            "image_id": 3,
+            "category": "shape_recognition",
+            "target_object_id": 2,
+            "target_ground_truth": "triangle",
+            "model_prediction": "circle",
+            "target_object_metadata": {
+                "color": "red",
+                "shape": "triangle",
+                "center": {
+                    "x": 314.0,
+                    "y": 72.0
+                },
+                "bbox": [
+                    297.0,
+                    55.0,
+                    331.0,
+                    89.0
+                ]
+            },
+            "predicted_attribute_matches_other_objects": [
+                {
+                    "object_id": 3,
+                    "attribute": "circle",
+                    "center_distance_px": 339.7,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 4,
+                    "attribute": "circle",
+                    "center_distance_px": 88.16,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "other_objects_ranked_by_center_distance": [
+                {
+                    "object_id": 4,
+                    "color": "purple",
+                    "shape": "circle",
+                    "center_distance_px": 88.16,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 1,
+                    "color": "yellow",
+                    "shape": "pentagon",
+                    "center_distance_px": 253.65,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 3,
+                    "color": "green",
+                    "shape": "circle",
+                    "center_distance_px": 339.7,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "evidence_flags": {
+                "prediction_matches_another_object_attribute": true,
+                "target_bbox_overlaps_another_object": false,
+                "target_has_nearby_object_with_same_predicted_attribute": true
+            },
+            "interpretation_limit": "These are observable correlations, not proof of the model's internal cause."
+        },
+        {
+            "question_id": "img_3_q_45",
+            "image_id": 3,
+            "category": "color_recognition",
+            "target_object_id": 4,
+            "target_ground_truth": "purple",
+            "model_prediction": "green",
+            "target_object_metadata": {
+                "color": "purple",
+                "shape": "circle",
+                "center": {
+                    "x": 292.5,
+                    "y": 157.5
+                },
+                "bbox": [
+                    258.0,
+                    123.0,
+                    327.0,
+                    192.0
+                ]
+            },
+            "predicted_attribute_matches_other_objects": [
+                {
+                    "object_id": 3,
+                    "attribute": "green",
+                    "center_distance_px": 251.54,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "other_objects_ranked_by_center_distance": [
+                {
+                    "object_id": 2,
+                    "color": "red",
+                    "shape": "triangle",
+                    "center_distance_px": 88.16,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 1,
+                    "color": "yellow",
+                    "shape": "pentagon",
+                    "center_distance_px": 191.92,
+                    "bbox_iou": 0.0
+                },
+                {
+                    "object_id": 3,
+                    "color": "green",
+                    "shape": "circle",
+                    "center_distance_px": 251.54,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "evidence_flags": {
+                "prediction_matches_another_object_attribute": true,
+                "target_bbox_overlaps_another_object": false,
+                "target_has_nearby_object_with_same_predicted_attribute": false
+            },
+            "interpretation_limit": "These are observable correlations, not proof of the model's internal cause."
+        },
+        {
+            "question_id": "img_4_q_53",
+            "image_id": 4,
+            "category": "color_recognition",
+            "target_object_id": 1,
+            "target_ground_truth": "red",
+            "model_prediction": "purple",
+            "target_object_metadata": {
+                "color": "red",
+                "shape": "pentagon",
+                "center": {
+                    "x": 383.5,
+                    "y": 200.5
+                },
+                "bbox": [
+                    350.0,
+                    167.0,
+                    417.0,
+                    234.0
+                ]
+            },
+            "predicted_attribute_matches_other_objects": [
+                {
+                    "object_id": 2,
+                    "attribute": "purple",
+                    "center_distance_px": 303.68,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "other_objects_ranked_by_center_distance": [
+                {
+                    "object_id": 2,
+                    "color": "purple",
+                    "shape": "square",
+                    "center_distance_px": 303.68,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "evidence_flags": {
+                "prediction_matches_another_object_attribute": true,
+                "target_bbox_overlaps_another_object": false,
+                "target_has_nearby_object_with_same_predicted_attribute": false
+            },
+            "interpretation_limit": "These are observable correlations, not proof of the model's internal cause."
+        },
+        {
+            "question_id": "img_4_q_54",
+            "image_id": 4,
+            "category": "shape_recognition",
+            "target_object_id": 1,
+            "target_ground_truth": "pentagon",
+            "model_prediction": "square",
+            "target_object_metadata": {
+                "color": "red",
+                "shape": "pentagon",
+                "center": {
+                    "x": 383.5,
+                    "y": 200.5
+                },
+                "bbox": [
+                    350.0,
+                    167.0,
+                    417.0,
+                    234.0
+                ]
+            },
+            "predicted_attribute_matches_other_objects": [
+                {
+                    "object_id": 2,
+                    "attribute": "square",
+                    "center_distance_px": 303.68,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "other_objects_ranked_by_center_distance": [
+                {
+                    "object_id": 2,
+                    "color": "purple",
+                    "shape": "square",
+                    "center_distance_px": 303.68,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "evidence_flags": {
+                "prediction_matches_another_object_attribute": true,
+                "target_bbox_overlaps_another_object": false,
+                "target_has_nearby_object_with_same_predicted_attribute": false
+            },
+            "interpretation_limit": "These are observable correlations, not proof of the model's internal cause."
+        },
+        {
+            "question_id": "img_4_q_55",
+            "image_id": 4,
+            "category": "color_recognition",
+            "target_object_id": 2,
+            "target_ground_truth": "purple",
+            "model_prediction": "red",
+            "target_object_metadata": {
+                "color": "purple",
+                "shape": "square",
+                "center": {
+                    "x": 98.0,
+                    "y": 97.0
+                },
+                "bbox": [
+                    66.0,
+                    65.0,
+                    130.0,
+                    129.0
+                ]
+            },
+            "predicted_attribute_matches_other_objects": [
+                {
+                    "object_id": 1,
+                    "attribute": "red",
+                    "center_distance_px": 303.68,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "other_objects_ranked_by_center_distance": [
+                {
+                    "object_id": 1,
+                    "color": "red",
+                    "shape": "pentagon",
+                    "center_distance_px": 303.68,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "evidence_flags": {
+                "prediction_matches_another_object_attribute": true,
+                "target_bbox_overlaps_another_object": false,
+                "target_has_nearby_object_with_same_predicted_attribute": false
+            },
+            "interpretation_limit": "These are observable correlations, not proof of the model's internal cause."
+        },
+        {
+            "question_id": "img_4_q_56",
+            "image_id": 4,
+            "category": "shape_recognition",
+            "target_object_id": 2,
+            "target_ground_truth": "square",
+            "model_prediction": "pentagon",
+            "target_object_metadata": {
+                "color": "purple",
+                "shape": "square",
+                "center": {
+                    "x": 98.0,
+                    "y": 97.0
+                },
+                "bbox": [
+                    66.0,
+                    65.0,
+                    130.0,
+                    129.0
+                ]
+            },
+            "predicted_attribute_matches_other_objects": [
+                {
+                    "object_id": 1,
+                    "attribute": "pentagon",
+                    "center_distance_px": 303.68,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "other_objects_ranked_by_center_distance": [
+                {
+                    "object_id": 1,
+                    "color": "red",
+                    "shape": "pentagon",
+                    "center_distance_px": 303.68,
+                    "bbox_iou": 0.0
+                }
+            ],
+            "evidence_flags": {
+                "prediction_matches_another_object_attribute": true,
+                "target_bbox_overlaps_another_object": false,
+                "target_has_nearby_object_with_same_predicted_attribute": false
+            },
+            "interpretation_limit": "These are observable correlations, not proof of the model's internal cause."
+        }
+    ],
+    "methodology": {
+        "checks": [
+            "Whether the predicted attribute belongs to another object in the same image.",
+            "Distance from the target object to objects matching the prediction.",
+            "Bounding-box overlap between the target and other objects.",
+            "Whether the same object has both color and shape errors."
+        ],
+        "limitations": [
+            "A matching attribute on another object is evidence of a possible confusion, not proof.",
+            "Bounding-box overlap and center distance are geometric proxies, not visual attention maps.",
+            "The analysis cannot reveal the model's internal reasoning or exact cause."
+        ]
+    }
+}

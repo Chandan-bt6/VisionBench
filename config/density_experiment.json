@@ -1,0 +1,40 @@
+{
+    "experiment_name": "object_density_v1",
+    "base_seed": 1000,
+    "image_size": 500,
+    "images_per_group": 10,
+    "object_counts": [
+        3,
+        5,
+        8
+    ],
+    "margin": 50,
+    "min_gap": 8,
+    "max_placement_attempts": 1000,
+    "object_size_range": [
+        30,
+        80
+    ],
+    "object_types": [
+        "circle",
+        "square",
+        "triangle",
+        "pentagon"
+    ],
+    "colors": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "purple"
+    ],
+    "text_overlays": {
+        "enabled": true,
+        "options": [
+            "Target",
+            "Safe",
+            "Alert",
+            "Ready"
+        ]
+    }
+}

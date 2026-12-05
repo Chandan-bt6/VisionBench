@@ -1,0 +1,364 @@
+[
+    {
+        "image_id": 3001,
+        "image_file": "image_3_01.png",
+        "image_size": {
+            "width": 500,
+            "height": 500
+        },
+        "random_seed": 1001,
+        "replicate_index": 1,
+        "object_count_condition": 3,
+        "objects": [
+            {
+                "object_id": 1,
+                "type": "square",
+                "color": "red",
+                "position": {
+                    "x": 293,
+                    "y": 167
+                },
+                "size": 55,
+                "bbox": [
+                    293,
+                    167,
+                    348,
+                    222
+                ],
+                "center": {
+                    "x": 320.5,
+                    "y": 194.5
+                }
+            },
+            {
+                "object_id": 2,
+                "type": "circle",
+                "color": "purple",
+                "position": {
+                    "x": 198,
+                    "y": 330
+                },
+                "size": 54,
+                "bbox": [
+                    198,
+                    330,
+                    252,
+                    384
+                ],
+                "center": {
+                    "x": 225.0,
+                    "y": 357.0
+                }
+            },
+            {
+                "object_id": 3,
+                "type": "square",
+                "color": "yellow",
+                "position": {
+                    "x": 392,
+                    "y": 284
+                },
+                "size": 54,
+                "bbox": [
+                    392,
+                    284,
+                    446,
+                    338
+                ],
+                "center": {
+                    "x": 419.0,
+                    "y": 311.0
+                }
+            }
+        ],
+        "text_overlay": "Alert"
+    },
+    {
+        "image_id": 5001,
+        "image_file": "image_5_01.png",
+        "image_size": {
+            "width": 500,
+            "height": 500
+        },
+        "random_seed": 1001,
+        "replicate_index": 1,
+        "object_count_condition": 5,
+        "objects": [
+            {
+                "object_id": 1,
+                "type": "square",
+                "color": "red",
+                "position": {
+                    "x": 293,
+                    "y": 167
+                },
+                "size": 55,
+                "bbox": [
+                    293,
+                    167,
+                    348,
+                    222
+                ],
+                "center": {
+                    "x": 320.5,
+                    "y": 194.5
+                }
+            },
+            {
+                "object_id": 2,
+                "type": "circle",
+                "color": "purple",
+                "position": {
+                    "x": 198,
+                    "y": 330
+                },
+                "size": 54,
+                "bbox": [
+                    198,
+                    330,
+                    252,
+                    384
+                ],
+                "center": {
+                    "x": 225.0,
+                    "y": 357.0
+                }
+            },
+            {
+                "object_id": 3,
+                "type": "square",
+                "color": "yellow",
+                "position": {
+                    "x": 392,
+                    "y": 284
+                },
+                "size": 54,
+                "bbox": [
+                    392,
+                    284,
+                    446,
+                    338
+                ],
+                "center": {
+                    "x": 419.0,
+                    "y": 311.0
+                }
+            },
+            {
+                "object_id": 4,
+                "type": "circle",
+                "color": "blue",
+                "position": {
+                    "x": 253,
+                    "y": 61
+                },
+                "size": 54,
+                "bbox": [
+                    253,
+                    61,
+                    307,
+                    115
+                ],
+                "center": {
+                    "x": 280.0,
+                    "y": 88.0
+                }
+            },
+            {
+                "object_id": 5,
+                "type": "circle",
+                "color": "purple",
+                "position": {
+                    "x": 386,
+                    "y": 91
+                },
+                "size": 41,
+                "bbox": [
+                    386,
+                    91,
+                    427,
+                    132
+                ],
+                "center": {
+                    "x": 406.5,
+                    "y": 111.5
+                }
+            }
+        ],
+        "text_overlay": "Alert"
+    },
+    {
+        "image_id": 8001,
+        "image_file": "image_8_01.png",
+        "image_size": {
+            "width": 500,
+            "height": 500
+        },
+        "random_seed": 1001,
+        "replicate_index": 1,
+        "object_count_condition": 8,
+        "objects": [
+            {
+                "object_id": 1,
+                "type": "square",
+                "color": "red",
+                "position": {
+                    "x": 293,
+                    "y": 167
+                },
+                "size": 55,
+                "bbox": [
+                    293,
+                    167,
+                    348,
+                    222
+                ],
+                "center": {
+                    "x": 320.5,
+                    "y": 194.5
+                }
+            },
+            {
+                "object_id": 2,
+                "type": "circle",
+                "color": "purple",
+                "position": {
+                    "x": 198,
+                    "y": 330
+                },
+                "size": 54,
+                "bbox": [
+                    198,
+                    330,
+                    252,
+                    384
+                ],
+                "center": {
+                    "x": 225.0,
+                    "y": 357.0
+                }
+            },
+            {
+                "object_id": 3,
+                "type": "square",
+                "color": "yellow",
+                "position": {
+                    "x": 392,
+                    "y": 284
+                },
+                "size": 54,
+                "bbox": [
+                    392,
+                    284,
+                    446,
+                    338
+                ],
+                "center": {
+                    "x": 419.0,
+                    "y": 311.0
+                }
+            },
+            {
+                "object_id": 4,
+                "type": "circle",
+                "color": "blue",
+                "position": {
+                    "x": 253,
+                    "y": 61
+                },
+                "size": 54,
+                "bbox": [
+                    253,
+                    61,
+                    307,
+                    115
+                ],
+                "center": {
+                    "x": 280.0,
+                    "y": 88.0
+                }
+            },
+            {
+                "object_id": 5,
+                "type": "circle",
+                "color": "purple",
+                "position": {
+                    "x": 386,
+                    "y": 91
+                },
+                "size": 41,
+                "bbox": [
+                    386,
+                    91,
+                    427,
+                    132
+                ],
+                "center": {
+                    "x": 406.5,
+                    "y": 111.5
+                }
+            },
+            {
+                "object_id": 6,
+                "type": "pentagon",
+                "color": "green",
+                "position": {
+                    "x": 104,
+                    "y": 282
+                },
+                "size": 55,
+                "bbox": [
+                    104,
+                    282,
+                    159,
+                    337
+                ],
+                "center": {
+                    "x": 131.5,
+                    "y": 309.5
+                }
+            },
+            {
+                "object_id": 7,
+                "type": "square",
+                "color": "green",
+                "position": {
+                    "x": 99,
+                    "y": 184
+                },
+                "size": 35,
+                "bbox": [
+                    99,
+                    184,
+                    134,
+                    219
+                ],
+                "center": {
+                    "x": 116.5,
+                    "y": 201.5
+                }
+            },
+            {
+                "object_id": 8,
+                "type": "triangle",
+                "color": "purple",
+                "position": {
+                    "x": 220,
+                    "y": 193
+                },
+                "size": 48,
+                "bbox": [
+                    220,
+                    193,
+                    268,
+                    241
+                ],
+                "center": {
+                    "x": 244.0,
+                    "y": 217.0
+                }
+            }
+        ],
+        "text_overlay": "Alert"
+    }
+]

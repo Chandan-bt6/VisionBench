@@ -1,0 +1,114 @@
+{
+    "image_id": 5005,
+    "image_file": "image_5_05.png",
+    "image_size": {
+        "width": 500,
+        "height": 500
+    },
+    "random_seed": 1005,
+    "replicate_index": 5,
+    "object_count_condition": 5,
+    "objects": [
+        {
+            "object_id": 1,
+            "type": "circle",
+            "color": "purple",
+            "position": {
+                "x": 114,
+                "y": 121
+            },
+            "size": 59,
+            "bbox": [
+                114,
+                121,
+                173,
+                180
+            ],
+            "center": {
+                "x": 143.5,
+                "y": 150.5
+            }
+        },
+        {
+            "object_id": 2,
+            "type": "circle",
+            "color": "purple",
+            "position": {
+                "x": 172,
+                "y": 318
+            },
+            "size": 41,
+            "bbox": [
+                172,
+                318,
+                213,
+                359
+            ],
+            "center": {
+                "x": 192.5,
+                "y": 338.5
+            }
+        },
+        {
+            "object_id": 3,
+            "type": "circle",
+            "color": "red",
+            "position": {
+                "x": 237,
+                "y": 83
+            },
+            "size": 79,
+            "bbox": [
+                237,
+                83,
+                316,
+                162
+            ],
+            "center": {
+                "x": 276.5,
+                "y": 122.5
+            }
+        },
+        {
+            "object_id": 4,
+            "type": "pentagon",
+            "color": "yellow",
+            "position": {
+                "x": 131,
+                "y": 373
+            },
+            "size": 54,
+            "bbox": [
+                131,
+                373,
+                185,
+                427
+            ],
+            "center": {
+                "x": 158.0,
+                "y": 400.0
+            }
+        },
+        {
+            "object_id": 5,
+            "type": "circle",
+            "color": "blue",
+            "position": {
+                "x": 377,
+                "y": 417
+            },
+            "size": 32,
+            "bbox": [
+                377,
+                417,
+                409,
+                449
+            ],
+            "center": {
+                "x": 393.0,
+                "y": 433.0
+            }
+        }
+    ],
+    "text_overlay": "Alert"
+}

@@ -1,0 +1,15 @@
+{
+  "scenario": "simple_shapes",
+  "num_images": 5,
+  "objects": {
+    "types": ["circle", "square", "triangle", "pentagon"],
+    "colors": ["red", "blue", "green", "yellow", "purple"],
+    "count_range": [2, 6]
+  },
+  "text_overlays": {
+    "enabled": true,
+    "font_size": 30,
+    "options": ["Target", "Safe", "Alert", "Ready"]
+  },
+  "question_types": ["count", "color", "shape", "text_recognition"]
+}

@@ -1,0 +1,92 @@
+{
+    "image_id": 3,
+    "image_file": "image_3.png",
+    "image_size": {
+        "width": 500,
+        "height": 500
+    },
+    "random_seed": 45,
+    "objects": [
+        {
+            "object_id": 1,
+            "type": "pentagon",
+            "color": "yellow",
+            "position": {
+                "x": 91,
+                "y": 205
+            },
+            "size": 46,
+            "bbox": [
+                91,
+                205,
+                137,
+                251
+            ],
+            "center": {
+                "x": 114.0,
+                "y": 228.0
+            }
+        },
+        {
+            "object_id": 2,
+            "type": "triangle",
+            "color": "red",
+            "position": {
+                "x": 297,
+                "y": 55
+            },
+            "size": 34,
+            "bbox": [
+                297,
+                55,
+                331,
+                89
+            ],
+            "center": {
+                "x": 314.0,
+                "y": 72.0
+            }
+        },
+        {
+            "object_id": 3,
+            "type": "circle",
+            "color": "green",
+            "position": {
+                "x": 209,
+                "y": 382
+            },
+            "size": 37,
+            "bbox": [
+                209,
+                382,
+                246,
+                419
+            ],
+            "center": {
+                "x": 227.5,
+                "y": 400.5
+            }
+        },
+        {
+            "object_id": 4,
+            "type": "circle",
+            "color": "purple",
+            "position": {
+                "x": 258,
+                "y": 123
+            },
+            "size": 69,
+            "bbox": [
+                258,
+                123,
+                327,
+                192
+            ],
+            "center": {
+                "x": 292.5,
+                "y": 157.5
+            }
+        }
+    ],
+    "text_overlay": "Target"
+}

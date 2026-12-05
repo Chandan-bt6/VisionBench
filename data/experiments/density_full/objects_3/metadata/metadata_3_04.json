@@ -1,0 +1,74 @@
+{
+    "image_id": 3004,
+    "image_file": "image_3_04.png",
+    "image_size": {
+        "width": 500,
+        "height": 500
+    },
+    "random_seed": 1004,
+    "replicate_index": 4,
+    "object_count_condition": 3,
+    "objects": [
+        {
+            "object_id": 1,
+            "type": "pentagon",
+            "color": "red",
+            "position": {
+                "x": 321,
+                "y": 168
+            },
+            "size": 62,
+            "bbox": [
+                321,
+                168,
+                383,
+                230
+            ],
+            "center": {
+                "x": 352.0,
+                "y": 199.0
+            }
+        },
+        {
+            "object_id": 2,
+            "type": "triangle",
+            "color": "yellow",
+            "position": {
+                "x": 95,
+                "y": 303
+            },
+            "size": 73,
+            "bbox": [
+                95,
+                303,
+                168,
+                376
+            ],
+            "center": {
+                "x": 131.5,
+                "y": 339.5
+            }
+        },
+        {
+            "object_id": 3,
+            "type": "circle",
+            "color": "purple",
+            "position": {
+                "x": 358,
+                "y": 315
+            },
+            "size": 69,
+            "bbox": [
+                358,
+                315,
+                427,
+                384
+            ],
+            "center": {
+                "x": 392.5,
+                "y": 349.5
+            }
+        }
+    ],
+    "text_overlay": "Ready"
+}

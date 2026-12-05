@@ -1,0 +1,589 @@
+{
+    "model": "gemini-2.5-flash",
+    "analysis_version": 2,
+    "attribute_error_count": 13,
+    "objects_with_both_color_and_shape_errors": 5,
+    "both_attribute_errors": [
+        {
+            "image_id": 2,
+            "object_id": 1,
+            "expected_attributes": {
+                "color": "blue",
+                "shape": "circle"
+            },
+            "predicted_attributes": {
+                "color": "purple",
+                "shape": "pentagon"
+            },
+            "predicted_pair_matches_other_object": false,
+            "color_match_candidates": [
+                {
+                    "object_id": 4,
+                    "attributes": {
+                        "color": "purple",
+                        "shape": "pentagon"
+                    }
+                },
+                {
+                    "object_id": 5,
+                    "attributes": {
+                        "color": "purple",
+                        "shape": "triangle"
+                    }
+                }
+            ],
+            "shape_match_candidates": [
+                {
+                    "object_id": 4,
+                    "attributes": {
+                        "color": "purple",
+                        "shape": "pentagon"
+                    }
+                }
+            ]
+        },
+        {
+            "image_id": 2,
+            "object_id": 5,
+            "expected_attributes": {
+                "color": "purple",
+                "shape": "triangle"
+            },
+            "predicted_attributes": {
+                "color": "blue",
+                "shape": "circle"
+            },
+            "predicted_pair_matches_other_object": false,
+            "color_match_candidates": [
+                {
+                    "object_id": 1,
+                    "attributes": {
+                        "color": "blue",
+                        "shape": "circle"
+                    }
+                },
+                {
+                    "object_id": 2,
+                    "attributes": {
+                        "color": "blue",
+                        "shape": "circle"
+                    }
+                },
+                {
+                    "object_id": 3,
+                    "attributes": {
+                        "color": "blue",
+                        "shape": "circle"
+                    }
+                }
+            ],
+            "shape_match_candidates": [
+                {
+                    "object_id": 1,
+                    "attributes": {
+                        "color": "blue",
+                        "shape": "circle"
+                    }
+                },
+                {
+                    "object_id": 2,
+                    "attributes": {
+                        "color": "blue",
+                        "shape": "circle"
+                    }
+                },
+                {
+                    "object_id": 3,
+                    "attributes": {
+                        "color": "blue",
+                        "shape": "circle"
+                    }
+                }
+            ]
+        },
+        {
+            "image_id": 3,
+            "object_id": 1,
+            "expected_attributes": {
+                "color": "yellow",
+                "shape": "pentagon"
+            },
+            "predicted_attributes": {
+                "color": "red",
+                "shape": "triangle"
+            },
+            "predicted_pair_matches_other_object": false,
+            "color_match_candidates": [
+                {
+                    "object_id": 2,
+                    "attributes": {
+                        "color": "red",
+                        "shape": "triangle"
+                    }
+                }
+            ],
+            "shape_match_candidates": [
+                {
+                    "object_id": 2,
+                    "attributes": {
+                        "color": "red",
+                        "shape": "triangle"
+                    }
+                }
+            ]
+        },
+        {
+            "image_id": 4,
+            "object_id": 1,
+            "expected_attributes": {
+                "color": "red",
+                "shape": "pentagon"
+            },
+            "predicted_attributes": {
+                "color": "purple",
+                "shape": "square"
+            },
+            "predicted_pair_matches_other_object": false,
+            "color_match_candidates": [
+                {
+                    "object_id": 2,
+                    "attributes": {
+                        "color": "purple",
+                        "shape": "square"
+                    }
+                }
+            ],
+            "shape_match_candidates": [
+                {
+                    "object_id": 2,
+                    "attributes": {
+                        "color": "purple",
+                        "shape": "square"
+                    }
+                }
+            ]
+        },
+        {
+            "image_id": 4,
+            "object_id": 2,
+            "expected_attributes": {
+                "color": "purple",
+                "shape": "square"
+            },
+            "predicted_attributes": {
+                "color": "red",
+                "shape": "pentagon"
+            },
+            "predicted_pair_matches_other_object": false,
+            "color_match_candidates": [
+                {
+                    "object_id": 1,
+                    "attributes": {
+                        "color": "red",
+                        "shape": "pentagon"
+                    }
+                }
+            ],
+            "shape_match_candidates": [
+                {
+                    "object_id": 1,
+                    "attributes": {
+                        "color": "red",
+                        "shape": "pentagon"
+                    }
+                }
+            ]
+        }
+    ],
+    "reciprocal_object_pair_swaps": [
+        {
+            "image_id": 4,
+            "object_a": 1,
+            "object_b": 2,
+            "evidence": "Each object's predicted color-shape pair equals the other's ground-truth pair."
+        }
+    ],
+    "errors": [
+        {
+            "question_id": "img_2_q_23",
+            "image_id": 2,
+            "category": "color_recognition",
+            "target_object_id": 1,
+            "expected_attribute": "blue",
+            "predicted_attribute": "purple",
+            "target_object_attributes": {
+                "color": "blue",
+                "shape": "circle"
+            },
+            "other_objects_with_predicted_attribute": [
+                {
+                    "object_id": 4,
+                    "attributes": {
+                        "color": "purple",
+                        "shape": "pentagon"
+                    }
+                },
+                {
+                    "object_id": 5,
+                    "attributes": {
+                        "color": "purple",
+                        "shape": "triangle"
+                    }
+                }
+            ],
+            "other_objects_matching_predicted_attribute_plus_target_other_attribute": []
+        },
+        {
+            "question_id": "img_2_q_24",
+            "image_id": 2,
+            "category": "shape_recognition",
+            "target_object_id": 1,
+            "expected_attribute": "circle",
+            "predicted_attribute": "pentagon",
+            "target_object_attributes": {
+                "color": "blue",
+                "shape": "circle"
+            },
+            "other_objects_with_predicted_attribute": [
+                {
+                    "object_id": 4,
+                    "attributes": {
+                        "color": "purple",
+                        "shape": "pentagon"
+                    }
+                }
+            ],
+            "other_objects_matching_predicted_attribute_plus_target_other_attribute": []
+        },
+        {
+            "question_id": "img_2_q_30",
+            "image_id": 2,
+            "category": "shape_recognition",
+            "target_object_id": 4,
+            "expected_attribute": "pentagon",
+            "predicted_attribute": "circle",
+            "target_object_attributes": {
+                "color": "purple",
+                "shape": "pentagon"
+            },
+            "other_objects_with_predicted_attribute": [
+                {
+                    "object_id": 1,
+                    "attributes": {
+                        "color": "blue",
+                        "shape": "circle"
+                    }
+                },
+                {
+                    "object_id": 2,
+                    "attributes": {
+                        "color": "blue",
+                        "shape": "circle"
+                    }
+                },
+                {
+                    "object_id": 3,
+                    "attributes": {
+                        "color": "blue",
+                        "shape": "circle"
+                    }
+                }
+            ],
+            "other_objects_matching_predicted_attribute_plus_target_other_attribute": []
+        },
+        {
+            "question_id": "img_2_q_31",
+            "image_id": 2,
+            "category": "color_recognition",
+            "target_object_id": 5,
+            "expected_attribute": "purple",
+            "predicted_attribute": "blue",
+            "target_object_attributes": {
+                "color": "purple",
+                "shape": "triangle"
+            },
+            "other_objects_with_predicted_attribute": [
+                {
+                    "object_id": 1,
+                    "attributes": {
+                        "color": "blue",
+                        "shape": "circle"
+                    }
+                },
+                {
+                    "object_id": 2,
+                    "attributes": {
+                        "color": "blue",
+                        "shape": "circle"
+                    }
+                },
+                {
+                    "object_id": 3,
+                    "attributes": {
+                        "color": "blue",
+                        "shape": "circle"
+                    }
+                }
+            ],
+            "other_objects_matching_predicted_attribute_plus_target_other_attribute": []
+        },
+        {
+            "question_id": "img_2_q_32",
+            "image_id": 2,
+            "category": "shape_recognition",
+            "target_object_id": 5,
+            "expected_attribute": "triangle",
+            "predicted_attribute": "circle",
+            "target_object_attributes": {
+                "color": "purple",
+                "shape": "triangle"
+            },
+            "other_objects_with_predicted_attribute": [
+                {
+                    "object_id": 1,
+                    "attributes": {
+                        "color": "blue",
+                        "shape": "circle"
+                    }
+                },
+                {
+                    "object_id": 2,
+                    "attributes": {
+                        "color": "blue",
+                        "shape": "circle"
+                    }
+                },
+                {
+                    "object_id": 3,
+                    "attributes": {
+                        "color": "blue",
+                        "shape": "circle"
+                    }
+                }
+            ],
+            "other_objects_matching_predicted_attribute_plus_target_other_attribute": []
+        },
+        {
+            "question_id": "img_3_q_39",
+            "image_id": 3,
+            "category": "color_recognition",
+            "target_object_id": 1,
+            "expected_attribute": "yellow",
+            "predicted_attribute": "red",
+            "target_object_attributes": {
+                "color": "yellow",
+                "shape": "pentagon"
+            },
+            "other_objects_with_predicted_attribute": [
+                {
+                    "object_id": 2,
+                    "attributes": {
+                        "color": "red",
+                        "shape": "triangle"
+                    }
+                }
+            ],
+            "other_objects_matching_predicted_attribute_plus_target_other_attribute": []
+        },
+        {
+            "question_id": "img_3_q_40",
+            "image_id": 3,
+            "category": "shape_recognition",
+            "target_object_id": 1,
+            "expected_attribute": "pentagon",
+            "predicted_attribute": "triangle",
+            "target_object_attributes": {
+                "color": "yellow",
+                "shape": "pentagon"
+            },
+            "other_objects_with_predicted_attribute": [
+                {
+                    "object_id": 2,
+                    "attributes": {
+                        "color": "red",
+                        "shape": "triangle"
+                    }
+                }
+            ],
+            "other_objects_matching_predicted_attribute_plus_target_other_attribute": []
+        },
+        {
+            "question_id": "img_3_q_42",
+            "image_id": 3,
+            "category": "shape_recognition",
+            "target_object_id": 2,
+            "expected_attribute": "triangle",
+            "predicted_attribute": "circle",
+            "target_object_attributes": {
+                "color": "red",
+                "shape": "triangle"
+            },
+            "other_objects_with_predicted_attribute": [
+                {
+                    "object_id": 3,
+                    "attributes": {
+                        "color": "green",
+                        "shape": "circle"
+                    }
+                },
+                {
+                    "object_id": 4,
+                    "attributes": {
+                        "color": "purple",
+                        "shape": "circle"
+                    }
+                }
+            ],
+            "other_objects_matching_predicted_attribute_plus_target_other_attribute": []
+        },
+        {
+            "question_id": "img_3_q_45",
+            "image_id": 3,
+            "category": "color_recognition",
+            "target_object_id": 4,
+            "expected_attribute": "purple",
+            "predicted_attribute": "green",
+            "target_object_attributes": {
+                "color": "purple",
+                "shape": "circle"
+            },
+            "other_objects_with_predicted_attribute": [
+                {
+                    "object_id": 3,
+                    "attributes": {
+                        "color": "green",
+                        "shape": "circle"
+                    }
+                }
+            ],
+            "other_objects_matching_predicted_attribute_plus_target_other_attribute": [
+                {
+                    "object_id": 3,
+                    "attributes": {
+                        "color": "green",
+                        "shape": "circle"
+                    }
+                }
+            ]
+        },
+        {
+            "question_id": "img_4_q_53",
+            "image_id": 4,
+            "category": "color_recognition",
+            "target_object_id": 1,
+            "expected_attribute": "red",
+            "predicted_attribute": "purple",
+            "target_object_attributes": {
+                "color": "red",
+                "shape": "pentagon"
+            },
+            "other_objects_with_predicted_attribute": [
+                {
+                    "object_id": 2,
+                    "attributes": {
+                        "color": "purple",
+                        "shape": "square"
+                    }
+                }
+            ],
+            "other_objects_matching_predicted_attribute_plus_target_other_attribute": []
+        },
+        {
+            "question_id": "img_4_q_54",
+            "image_id": 4,
+            "category": "shape_recognition",
+            "target_object_id": 1,
+            "expected_attribute": "pentagon",
+            "predicted_attribute": "square",
+            "target_object_attributes": {
+                "color": "red",
+                "shape": "pentagon"
+            },
+            "other_objects_with_predicted_attribute": [
+                {
+                    "object_id": 2,
+                    "attributes": {
+                        "color": "purple",
+                        "shape": "square"
+                    }
+                }
+            ],
+            "other_objects_matching_predicted_attribute_plus_target_other_attribute": []
+        },
+        {
+            "question_id": "img_4_q_55",
+            "image_id": 4,
+            "category": "color_recognition",
+            "target_object_id": 2,
+            "expected_attribute": "purple",
+            "predicted_attribute": "red",
+            "target_object_attributes": {
+                "color": "purple",
+                "shape": "square"
+            },
+            "other_objects_with_predicted_attribute": [
+                {
+                    "object_id": 1,
+                    "attributes": {
+                        "color": "red",
+                        "shape": "pentagon"
+                    }
+                }
+            ],
+            "other_objects_matching_predicted_attribute_plus_target_other_attribute": []
+        },
+        {
+            "question_id": "img_4_q_56",
+            "image_id": 4,
+            "category": "shape_recognition",
+            "target_object_id": 2,
+            "expected_attribute": "square",
+            "predicted_attribute": "pentagon",
+            "target_object_attributes": {
+                "color": "purple",
+                "shape": "square"
+            },
+            "other_objects_with_predicted_attribute": [
+                {
+                    "object_id": 1,
+                    "attributes": {
+                        "color": "red",
+                        "shape": "pentagon"
+                    }
+                }
+            ],
+            "other_objects_matching_predicted_attribute_plus_target_other_attribute": []
+        }
+    ],
+    "summary": {
+        "errors_by_image": {
+            "2": {
+                "color": 2,
+                "shape": 3,
+                "total": 5
+            },
+            "3": {
+                "color": 2,
+                "shape": 2,
+                "total": 4
+            },
+            "4": {
+                "color": 2,
+                "shape": 2,
+                "total": 4
+            }
+        },
+        "errors_by_category": {
+            "color_recognition": 6,
+            "shape_recognition": 7
+        },
+        "objects_with_both_attribute_errors": 5,
+        "both_attribute_predictions_match_another_object_pair": 0,
+        "reciprocal_swaps_detected": 1
+    },
+    "limitations": [
+        "Matching another object's attributes is evidence of a scene-consistent confusion, not proof of internal visual attention.",
+        "A reciprocal swap is a strong output-level pattern, but it does not establish the model's internal mechanism.",
+        "This analysis is limited to incorrect color and shape questions in this dataset."
+    ]
+}

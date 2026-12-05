@@ -1,0 +1,74 @@
+{
+    "image_id": 3005,
+    "image_file": "image_3_05.png",
+    "image_size": {
+        "width": 500,
+        "height": 500
+    },
+    "random_seed": 1005,
+    "replicate_index": 5,
+    "object_count_condition": 3,
+    "objects": [
+        {
+            "object_id": 1,
+            "type": "circle",
+            "color": "purple",
+            "position": {
+                "x": 114,
+                "y": 121
+            },
+            "size": 59,
+            "bbox": [
+                114,
+                121,
+                173,
+                180
+            ],
+            "center": {
+                "x": 143.5,
+                "y": 150.5
+            }
+        },
+        {
+            "object_id": 2,
+            "type": "circle",
+            "color": "purple",
+            "position": {
+                "x": 172,
+                "y": 318
+            },
+            "size": 41,
+            "bbox": [
+                172,
+                318,
+                213,
+                359
+            ],
+            "center": {
+                "x": 192.5,
+                "y": 338.5
+            }
+        },
+        {
+            "object_id": 3,
+            "type": "circle",
+            "color": "red",
+            "position": {
+                "x": 237,
+                "y": 83
+            },
+            "size": 79,
+            "bbox": [
+                237,
+                83,
+                316,
+                162
+            ],
+            "center": {
+                "x": 276.5,
+                "y": 122.5
+            }
+        }
+    ],
+    "text_overlay": "Alert"
+}

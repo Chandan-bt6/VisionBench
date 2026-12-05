@@ -1,0 +1,120 @@
+{
+    "image_id": 5002,
+    "image_file": "image_5_02_labeled.png",
+    "image_size": {
+        "width": 500,
+        "height": 500
+    },
+    "random_seed": 1002,
+    "replicate_index": 2,
+    "object_count_condition": 5,
+    "objects": [
+        {
+            "object_id": 1,
+            "type": "pentagon",
+            "color": "purple",
+            "position": {
+                "x": 157,
+                "y": 208
+            },
+            "size": 30,
+            "bbox": [
+                157,
+                208,
+                187,
+                238
+            ],
+            "center": {
+                "x": 172.0,
+                "y": 223.0
+            },
+            "label": "A"
+        },
+        {
+            "object_id": 2,
+            "type": "pentagon",
+            "color": "red",
+            "position": {
+                "x": 87,
+                "y": 296
+            },
+            "size": 61,
+            "bbox": [
+                87,
+                296,
+                148,
+                357
+            ],
+            "center": {
+                "x": 117.5,
+                "y": 326.5
+            },
+            "label": "B"
+        },
+        {
+            "object_id": 3,
+            "type": "square",
+            "color": "blue",
+            "position": {
+                "x": 168,
+                "y": 262
+            },
+            "size": 41,
+            "bbox": [
+                168,
+                262,
+                209,
+                303
+            ],
+            "center": {
+                "x": 188.5,
+                "y": 282.5
+            },
+            "label": "C"
+        },
+        {
+            "object_id": 4,
+            "type": "circle",
+            "color": "green",
+            "position": {
+                "x": 83,
+                "y": 214
+            },
+            "size": 33,
+            "bbox": [
+                83,
+                214,
+                116,
+                247
+            ],
+            "center": {
+                "x": 99.5,
+                "y": 230.5
+            },
+            "label": "D"
+        },
+        {
+            "object_id": 5,
+            "type": "pentagon",
+            "color": "green",
+            "position": {
+                "x": 233,
+                "y": 142
+            },
+            "size": 38,
+            "bbox": [
+                233,
+                142,
+                271,
+                180
+            ],
+            "center": {
+                "x": 252.0,
+                "y": 161.0
+            },
+            "label": "E"
+        }
+    ],
+    "text_overlay": "Alert",
+    "labeling": "visible_letter_labels"
+}

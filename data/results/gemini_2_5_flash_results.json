@@ -1,0 +1,608 @@
+{
+    "model": "gemini-2.5-flash",
+    "evaluated_at": "2026-12-03T09:28:24.031347+00:00",
+    "total_questions": 60,
+    "completed_questions": 60,
+    "results": [
+        {
+            "question_id": "img_0_q_1",
+            "image_id": 0,
+            "category": "counting",
+            "question": "How many total objects are in the image?",
+            "expected_answer": "2",
+            "predicted_answer": "2",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_0_q_2",
+            "image_id": 0,
+            "category": "ocr",
+            "question": "What text is written on the image?",
+            "expected_answer": "Target",
+            "predicted_answer": "Target",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_0_q_3",
+            "image_id": 0,
+            "category": "color_recognition",
+            "question": "What is the color of object 1?",
+            "expected_answer": "green",
+            "predicted_answer": "Green",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_0_q_4",
+            "image_id": 0,
+            "category": "shape_recognition",
+            "question": "What is the shape of object 1?",
+            "expected_answer": "circle",
+            "predicted_answer": "circle",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_0_q_5",
+            "image_id": 0,
+            "category": "color_recognition",
+            "question": "What is the color of object 2?",
+            "expected_answer": "purple",
+            "predicted_answer": "purple",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_0_q_6",
+            "image_id": 0,
+            "category": "shape_recognition",
+            "question": "What is the shape of object 2?",
+            "expected_answer": "circle",
+            "predicted_answer": "Circle",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_0_q_7",
+            "image_id": 0,
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the left?",
+            "expected_answer": "Object 1",
+            "predicted_answer": "Green circle",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_0_q_8",
+            "image_id": 0,
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the right?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "Purple circle",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_0_q_9",
+            "image_id": 0,
+            "category": "spatial_reasoning",
+            "question": "Which object is highest in the image?",
+            "expected_answer": "Object 1",
+            "predicted_answer": "Green circle",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_0_q_10",
+            "image_id": 0,
+            "category": "spatial_reasoning",
+            "question": "Which two objects have the closest centers?",
+            "expected_answer": "Object 1 and Object 2",
+            "predicted_answer": "The green circle and the purple circle.",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_1_q_11",
+            "image_id": 1,
+            "category": "counting",
+            "question": "How many total objects are in the image?",
+            "expected_answer": "2",
+            "predicted_answer": "2",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_1_q_12",
+            "image_id": 1,
+            "category": "ocr",
+            "question": "What text is written on the image?",
+            "expected_answer": "Ready",
+            "predicted_answer": "Ready",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_1_q_13",
+            "image_id": 1,
+            "category": "color_recognition",
+            "question": "What is the color of object 1?",
+            "expected_answer": "blue",
+            "predicted_answer": "blue",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_1_q_14",
+            "image_id": 1,
+            "category": "shape_recognition",
+            "question": "What is the shape of object 1?",
+            "expected_answer": "triangle",
+            "predicted_answer": "triangle",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_1_q_15",
+            "image_id": 1,
+            "category": "color_recognition",
+            "question": "What is the color of object 2?",
+            "expected_answer": "purple",
+            "predicted_answer": "purple",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_1_q_16",
+            "image_id": 1,
+            "category": "shape_recognition",
+            "question": "What is the shape of object 2?",
+            "expected_answer": "pentagon",
+            "predicted_answer": "pentagon",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_1_q_17",
+            "image_id": 1,
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the left?",
+            "expected_answer": "Object 1",
+            "predicted_answer": "Blue triangle",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_1_q_18",
+            "image_id": 1,
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the right?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "Purple pentagon",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_1_q_19",
+            "image_id": 1,
+            "category": "spatial_reasoning",
+            "question": "Which object is highest in the image?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "The purple pentagon",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_1_q_20",
+            "image_id": 1,
+            "category": "spatial_reasoning",
+            "question": "Which two objects have the closest centers?",
+            "expected_answer": "Object 1 and Object 2",
+            "predicted_answer": "Based on the image, the blue triangle and the purple pentagon are the only two objects present, so they are the closest to each other.",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_21",
+            "image_id": 2,
+            "category": "counting",
+            "question": "How many total objects are in the image?",
+            "expected_answer": "5",
+            "predicted_answer": "5",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_22",
+            "image_id": 2,
+            "category": "ocr",
+            "question": "What text is written on the image?",
+            "expected_answer": "Target",
+            "predicted_answer": "Target",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_23",
+            "image_id": 2,
+            "category": "color_recognition",
+            "question": "What is the color of object 1?",
+            "expected_answer": "blue",
+            "predicted_answer": "purple",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_24",
+            "image_id": 2,
+            "category": "shape_recognition",
+            "question": "What is the shape of object 1?",
+            "expected_answer": "circle",
+            "predicted_answer": "Pentagon",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_25",
+            "image_id": 2,
+            "category": "color_recognition",
+            "question": "What is the color of object 2?",
+            "expected_answer": "blue",
+            "predicted_answer": "blue",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_26",
+            "image_id": 2,
+            "category": "shape_recognition",
+            "question": "What is the shape of object 2?",
+            "expected_answer": "circle",
+            "predicted_answer": "Circle",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_27",
+            "image_id": 2,
+            "category": "color_recognition",
+            "question": "What is the color of object 3?",
+            "expected_answer": "blue",
+            "predicted_answer": "Blue",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_28",
+            "image_id": 2,
+            "category": "shape_recognition",
+            "question": "What is the shape of object 3?",
+            "expected_answer": "circle",
+            "predicted_answer": "Circle",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_29",
+            "image_id": 2,
+            "category": "color_recognition",
+            "question": "What is the color of object 4?",
+            "expected_answer": "purple",
+            "predicted_answer": "purple",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_30",
+            "image_id": 2,
+            "category": "shape_recognition",
+            "question": "What is the shape of object 4?",
+            "expected_answer": "pentagon",
+            "predicted_answer": "Circle",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_31",
+            "image_id": 2,
+            "category": "color_recognition",
+            "question": "What is the color of object 5?",
+            "expected_answer": "purple",
+            "predicted_answer": "Blue",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_32",
+            "image_id": 2,
+            "category": "shape_recognition",
+            "question": "What is the shape of object 5?",
+            "expected_answer": "triangle",
+            "predicted_answer": "circle",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_33",
+            "image_id": 2,
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the left?",
+            "expected_answer": "Object 4",
+            "predicted_answer": "Purple pentagon",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_34",
+            "image_id": 2,
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the right?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "Blue circle (largest one, on the right)",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_35",
+            "image_id": 2,
+            "category": "spatial_reasoning",
+            "question": "Which object is highest in the image?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "Blue circle",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_2_q_36",
+            "image_id": 2,
+            "category": "spatial_reasoning",
+            "question": "Which two objects have the closest centers?",
+            "expected_answer": "Object 1 and Object 4",
+            "predicted_answer": "The purple pentagon and the blue circle.",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_3_q_37",
+            "image_id": 3,
+            "category": "counting",
+            "question": "How many total objects are in the image?",
+            "expected_answer": "4",
+            "predicted_answer": "4",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_3_q_38",
+            "image_id": 3,
+            "category": "ocr",
+            "question": "What text is written on the image?",
+            "expected_answer": "Target",
+            "predicted_answer": "Target",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_3_q_39",
+            "image_id": 3,
+            "category": "color_recognition",
+            "question": "What is the color of object 1?",
+            "expected_answer": "yellow",
+            "predicted_answer": "Red",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_3_q_40",
+            "image_id": 3,
+            "category": "shape_recognition",
+            "question": "What is the shape of object 1?",
+            "expected_answer": "pentagon",
+            "predicted_answer": "Triangle",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_3_q_41",
+            "image_id": 3,
+            "category": "color_recognition",
+            "question": "What is the color of object 2?",
+            "expected_answer": "red",
+            "predicted_answer": "red",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_3_q_42",
+            "image_id": 3,
+            "category": "shape_recognition",
+            "question": "What is the shape of object 2?",
+            "expected_answer": "triangle",
+            "predicted_answer": "Circle",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_3_q_43",
+            "image_id": 3,
+            "category": "color_recognition",
+            "question": "What is the color of object 3?",
+            "expected_answer": "green",
+            "predicted_answer": "green",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_3_q_44",
+            "image_id": 3,
+            "category": "shape_recognition",
+            "question": "What is the shape of object 3?",
+            "expected_answer": "circle",
+            "predicted_answer": "Circle",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_3_q_45",
+            "image_id": 3,
+            "category": "color_recognition",
+            "question": "What is the color of object 4?",
+            "expected_answer": "purple",
+            "predicted_answer": "Green",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_3_q_46",
+            "image_id": 3,
+            "category": "shape_recognition",
+            "question": "What is the shape of object 4?",
+            "expected_answer": "circle",
+            "predicted_answer": "Circle",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_3_q_47",
+            "image_id": 3,
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the left?",
+            "expected_answer": "Object 1",
+            "predicted_answer": "Yellow pentagon",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_3_q_48",
+            "image_id": 3,
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the right?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "red triangle",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_3_q_49",
+            "image_id": 3,
+            "category": "spatial_reasoning",
+            "question": "Which object is highest in the image?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "Red triangle",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_3_q_50",
+            "image_id": 3,
+            "category": "spatial_reasoning",
+            "question": "Which two objects have the closest centers?",
+            "expected_answer": "Object 2 and Object 4",
+            "predicted_answer": "The red triangle and the purple circle",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_4_q_51",
+            "image_id": 4,
+            "category": "counting",
+            "question": "How many total objects are in the image?",
+            "expected_answer": "2",
+            "predicted_answer": "2",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_4_q_52",
+            "image_id": 4,
+            "category": "ocr",
+            "question": "What text is written on the image?",
+            "expected_answer": "Target",
+            "predicted_answer": "Target",
+            "is_correct": true,
+            "error": null
+        },
+        {
+            "question_id": "img_4_q_53",
+            "image_id": 4,
+            "category": "color_recognition",
+            "question": "What is the color of object 1?",
+            "expected_answer": "red",
+            "predicted_answer": "purple",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_4_q_54",
+            "image_id": 4,
+            "category": "shape_recognition",
+            "question": "What is the shape of object 1?",
+            "expected_answer": "pentagon",
+            "predicted_answer": "Square",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_4_q_55",
+            "image_id": 4,
+            "category": "color_recognition",
+            "question": "What is the color of object 2?",
+            "expected_answer": "purple",
+            "predicted_answer": "red",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_4_q_56",
+            "image_id": 4,
+            "category": "shape_recognition",
+            "question": "What is the shape of object 2?",
+            "expected_answer": "square",
+            "predicted_answer": "pentagon",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_4_q_57",
+            "image_id": 4,
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the left?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "purple square",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_4_q_58",
+            "image_id": 4,
+            "category": "spatial_reasoning",
+            "question": "Which object is farthest to the right?",
+            "expected_answer": "Object 1",
+            "predicted_answer": "red pentagon",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_4_q_59",
+            "image_id": 4,
+            "category": "spatial_reasoning",
+            "question": "Which object is highest in the image?",
+            "expected_answer": "Object 2",
+            "predicted_answer": "The purple square",
+            "is_correct": false,
+            "error": null
+        },
+        {
+            "question_id": "img_4_q_60",
+            "image_id": 4,
+            "category": "spatial_reasoning",
+            "question": "Which two objects have the closest centers?",
+            "expected_answer": "Object 1 and Object 2",
+            "predicted_answer": "Purple square and red pentagon",
+            "is_correct": false,
+            "error": null
+        }
+    ]
+}

@@ -1,0 +1,112 @@
+{
+    "image_id": 2,
+    "image_file": "image_2.png",
+    "image_size": {
+        "width": 500,
+        "height": 500
+    },
+    "random_seed": 44,
+    "objects": [
+        {
+            "object_id": 1,
+            "type": "circle",
+            "color": "blue",
+            "position": {
+                "x": 165,
+                "y": 198
+            },
+            "size": 54,
+            "bbox": [
+                165,
+                198,
+                219,
+                252
+            ],
+            "center": {
+                "x": 192.0,
+                "y": 225.0
+            }
+        },
+        {
+            "object_id": 2,
+            "type": "circle",
+            "color": "blue",
+            "position": {
+                "x": 341,
+                "y": 54
+            },
+            "size": 37,
+            "bbox": [
+                341,
+                54,
+                378,
+                91
+            ],
+            "center": {
+                "x": 359.5,
+                "y": 72.5
+            }
+        },
+        {
+            "object_id": 3,
+            "type": "circle",
+            "color": "blue",
+            "position": {
+                "x": 313,
+                "y": 205
+            },
+            "size": 79,
+            "bbox": [
+                313,
+                205,
+                392,
+                284
+            ],
+            "center": {
+                "x": 352.5,
+                "y": 244.5
+            }
+        },
+        {
+            "object_id": 4,
+            "type": "pentagon",
+            "color": "purple",
+            "position": {
+                "x": 87,
+                "y": 223
+            },
+            "size": 52,
+            "bbox": [
+                87,
+                223,
+                139,
+                275
+            ],
+            "center": {
+                "x": 113.0,
+                "y": 249.0
+            }
+        },
+        {
+            "object_id": 5,
+            "type": "triangle",
+            "color": "purple",
+            "position": {
+                "x": 107,
+                "y": 311
+            },
+            "size": 40,
+            "bbox": [
+                107,
+                311,
+                147,
+                351
+            ],
+            "center": {
+                "x": 127.0,
+                "y": 331.0
+            }
+        }
+    ],
+    "text_overlay": "Target"
+}

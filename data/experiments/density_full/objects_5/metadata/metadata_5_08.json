@@ -1,0 +1,114 @@
+{
+    "image_id": 5008,
+    "image_file": "image_5_08.png",
+    "image_size": {
+        "width": 500,
+        "height": 500
+    },
+    "random_seed": 1008,
+    "replicate_index": 8,
+    "object_count_condition": 5,
+    "objects": [
+        {
+            "object_id": 1,
+            "type": "triangle",
+            "color": "green",
+            "position": {
+                "x": 258,
+                "y": 74
+            },
+            "size": 41,
+            "bbox": [
+                258,
+                74,
+                299,
+                115
+            ],
+            "center": {
+                "x": 278.5,
+                "y": 94.5
+            }
+        },
+        {
+            "object_id": 2,
+            "type": "triangle",
+            "color": "purple",
+            "position": {
+                "x": 344,
+                "y": 88
+            },
+            "size": 48,
+            "bbox": [
+                344,
+                88,
+                392,
+                136
+            ],
+            "center": {
+                "x": 368.0,
+                "y": 112.0
+            }
+        },
+        {
+            "object_id": 3,
+            "type": "circle",
+            "color": "green",
+            "position": {
+                "x": 368,
+                "y": 226
+            },
+            "size": 80,
+            "bbox": [
+                368,
+                226,
+                448,
+                306
+            ],
+            "center": {
+                "x": 408.0,
+                "y": 266.0
+            }
+        },
+        {
+            "object_id": 4,
+            "type": "triangle",
+            "color": "green",
+            "position": {
+                "x": 372,
+                "y": 152
+            },
+            "size": 63,
+            "bbox": [
+                372,
+                152,
+                435,
+                215
+            ],
+            "center": {
+                "x": 403.5,
+                "y": 183.5
+            }
+        },
+        {
+            "object_id": 5,
+            "type": "triangle",
+            "color": "blue",
+            "position": {
+                "x": 388,
+                "y": 357
+            },
+            "size": 41,
+            "bbox": [
+                388,
+                357,
+                429,
+                398
+            ],
+            "center": {
+                "x": 408.5,
+                "y": 377.5
+            }
+        }
+    ],
+    "text_overlay": "Safe"
+}

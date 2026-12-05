@@ -1,0 +1,52 @@
+{
+    "image_id": 4,
+    "image_file": "image_4.png",
+    "image_size": {
+        "width": 500,
+        "height": 500
+    },
+    "random_seed": 46,
+    "objects": [
+        {
+            "object_id": 1,
+            "type": "pentagon",
+            "color": "red",
+            "position": {
+                "x": 350,
+                "y": 167
+            },
+            "size": 67,
+            "bbox": [
+                350,
+                167,
+                417,
+                234
+            ],
+            "center": {
+                "x": 383.5,
+                "y": 200.5
+            }
+        },
+        {
+            "object_id": 2,
+            "type": "square",
+            "color": "purple",
+            "position": {
+                "x": 66,
+                "y": 65
+            },
+            "size": 64,
+            "bbox": [
+                66,
+                65,
+                130,
+                129
+            ],
+            "center": {
+                "x": 98.0,
+                "y": 97.0
+            }
+        }
+    ],
+    "text_overlay": "Target"
+}

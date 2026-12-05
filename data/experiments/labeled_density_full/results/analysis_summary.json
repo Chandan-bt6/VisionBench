@@ -1,0 +1,72 @@
+{
+    "experiment": "labeled_object_density_v1_full",
+    "model": "gemini-2.5-flash",
+    "source_file": "gemini_2_5_flash_labeled_full_rescored.json",
+    "dataset_questions": 528,
+    "result_records": 528,
+    "completed_responses": 507,
+    "api_errors": 21,
+    "correct_predictions": 488,
+    "overall_accuracy_percent": 96.25,
+    "accuracy_by_object_count": {
+        "3": {
+            "total_questions": 130,
+            "completed_responses": 129,
+            "correct": 126,
+            "api_errors": 1,
+            "accuracy_percent": 97.67
+        },
+        "5": {
+            "total_questions": 170,
+            "completed_responses": 160,
+            "correct": 152,
+            "api_errors": 10,
+            "accuracy_percent": 95.0
+        },
+        "8": {
+            "total_questions": 228,
+            "completed_responses": 218,
+            "correct": 210,
+            "api_errors": 10,
+            "accuracy_percent": 96.33
+        }
+    },
+    "accuracy_by_category": {
+        "color_recognition": {
+            "total_questions": 160,
+            "completed_responses": 151,
+            "correct": 151,
+            "api_errors": 9,
+            "accuracy_percent": 100.0
+        },
+        "counting": {
+            "total_questions": 30,
+            "completed_responses": 30,
+            "correct": 30,
+            "api_errors": 0,
+            "accuracy_percent": 100.0
+        },
+        "ocr": {
+            "total_questions": 30,
+            "completed_responses": 30,
+            "correct": 30,
+            "api_errors": 0,
+            "accuracy_percent": 100.0
+        },
+        "shape_recognition": {
+            "total_questions": 160,
+            "completed_responses": 154,
+            "correct": 154,
+            "api_errors": 6,
+            "accuracy_percent": 100.0
+        },
+        "spatial_reasoning": {
+            "total_questions": 148,
+            "completed_responses": 142,
+            "correct": 123,
+            "api_errors": 6,
+            "accuracy_percent": 86.62
+        }
+    },
+    "evaluation_note": "These results belong to the original 528-question experiment, not the revised 517-question dataset."
+}
