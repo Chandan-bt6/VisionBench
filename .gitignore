@@ -15,3 +15,6 @@ env/
 
 # Editor
 .vscode/
+# Local experiment outputs (incomplete or intermediate)
+data/experiments/labeled_density_full/results/gemini_2_5_flash_labeled_full_rescored_before_thresholds.json
+data/experiments/labeled_density_full/results/gemini_2_5_flash_labeled_full_thresholded_v2.json
