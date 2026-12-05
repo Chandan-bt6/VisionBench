@@ -175,6 +175,4 @@ The full model evaluation of this revised 517-question dataset is pending. The h
 - Matplotlib
 - JSON-based metadata and evaluation datasets
 
-## Security
-
 Never commit `.env` files, API keys, or private credentials. Use environment variables for API authentication.
