@@ -153,9 +153,30 @@ These results describe one historical experiment with Gemini 2.5 Flash. They sho
 
 ## Dataset Validation and Evaluation Status
 
-The revised labeled QA dataset contains 517 questions across 30 images. Its answers passed independent consistency checks against the generated metadata, with zero validation errors.
+The revised labeled QA dataset contains **517 questions across 30 images**. Its answers passed consistency checks against the generated metadata, with zero validation errors.
 
-The full model evaluation of this revised 517-question dataset is pending. The historical 528-question results above are reported separately and must not be treated as results from the revised dataset.
+### Dataset revision
+
+The initial labeled dataset contained 528 questions. After applying minimum coordinate-separation thresholds to reduce ambiguous spatial reasoning questions, 11 questions were removed, resulting in 517 questions.
+
+- Initial dataset: 528 questions
+- Revised dataset: 517 questions
+- Removed questions: 11
+- Added questions: 0
+- All removed questions belonged to spatial reasoning.
+
+The generator uses the following heuristic thresholds:
+
+- `MIN_EXTREME_GAP = 5.0` pixels for extreme-position questions.
+- `MIN_CLOSEST_PAIR_GAP = 5.0` pixels for closest-pair questions.
+
+These thresholds are intended to reduce ambiguous questions. They are heuristic design choices and have not yet been independently validated as perceptual ambiguity boundaries.
+
+The revised dataset was reproduced exactly by the current generation pipeline, and a content-based comparison confirmed the 11 removals and zero additions.
+
+### Evaluation status
+
+The full model evaluation of the revised 517-question dataset is pending. The historical 528-question results reported above belong to the original dataset and must not be interpreted as results from the revised dataset.
 
 ## Limitations
 
